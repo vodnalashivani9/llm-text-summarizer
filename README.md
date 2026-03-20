@@ -1,6 +1,6 @@
-# LLM Text Summarizer
 
-## 📌 Description
+
+##  Description
 This is a simple command-line tool that takes unstructured text as input and generates a structured summary using an LLM API.
 
 The output includes:
@@ -10,7 +10,7 @@ The output includes:
 
 ---
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 
 1. Install dependencies:
 pip install groq
@@ -28,7 +28,7 @@ python app.py (paste text manually)
 
 ---
 
-## 🤖 API Used
+## API Used
 Groq API (LLaMA 3.1 8B Instant)
 
 Reason:
@@ -38,7 +38,7 @@ Reason:
 
 ---
 
-## 🧠 Prompt Design
+## Prompt Design
 The prompt is designed to:
 - Force structured JSON output
 - Ensure consistency
@@ -46,21 +46,21 @@ The prompt is designed to:
 
 ---
 
-## ⚖️ Trade-offs
+## Trade-offs
 - Basic error handling
 - No retry mechanism
 - No UI (CLI only)
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 - Add batch file support
 - Add confidence score
 - Build web UI
 
 ---
 
-## 📊 Example Output
+## Example Output
 
 SUMMARY:
 Discipline helps individuals stay consistent and achieve long-term success.
